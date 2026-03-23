@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Yogesh Uphaar Gruh</title>
+<style>
+body{
+font-family:Arial;
+background:#fff3e0;
+text-align:center;
+}
+
+.card{
+background:white;
+padding:10px;
+margin:10px;
+border-radius:10px;
+box-shadow:0 0 5px gray;
+}
+
+input, button{
+margin:5px;
+padding:10px;
+}
+
+.hidden{
+display:none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="login">
+<h2>Admin Login</h2>
+<input id="user" placeholder="Username"><br>
+<input id="pass" type="password" placeholder="Password"><br>
+<button onclick="login()">Login</button>
+<button onclick="showCustomer()">Customer View</button>
+</div>
+
+<!-- ADMIN PANEL -->
+<div id="admin" class="hidden">
+<h1>Admin Panel</h1>
+
+<input id="pname" placeholder="Product Name">
+<input id="pprice" placeholder="Price">
+<button onclick="addProduct()">Add Product</button>
+
+<div id="adminProducts"></div>
+<button onclick="logout()">Logout</button>
+</div>
+
+<!-- CUSTOMER -->
+<div id="customer" class="hidden">
+<h1>Yogesh Uphaar Gruh</h1>
+
+<input id="cname" placeholder="Your Name">
+<input id="cphone" placeholder="Phone"><br>
+
+<h2>Products</h2>
+<div id="products"></div>
+
+<h3>Pickup</h3>
+<input type="date" id="date">
+<input type="time" id="time">
+
+<button onclick="book()">Book & WhatsApp</button>
+
+<h3 id="bill"></h3>
+
+<button onclick="backLogin()">Back</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
